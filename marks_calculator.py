@@ -16,3 +16,17 @@ print("\n----- RESULT -----")
 print("Student Name:", name)
 print("Total Marks:", total)
 print("Average:", average)
+
+if average >= 90:
+    grade = "A"
+elif average >= 80:
+    grade = "B"
+elif average >= 70:
+    grade = "C"
+elif average >= 60:
+    grade = "D"
+else:
+    grade = "Fail"
+
+print("Grade:", grade)
+
