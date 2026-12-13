@@ -28,4 +28,5 @@ How to Run
 2. Download or clone this repository.
 3. Open the project folder.
 4. Run the Python file.
-5.  python "marks calculatior.py"
+5. python marks_calculator.py
+   
