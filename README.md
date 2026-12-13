@@ -1,32 +1,25 @@
-# python-practice-projects
-My Python programming practice and beginner projects as a B.Tech AIML student.
+Hi, I'm Shivani! 👋
 
-# Python Practice Projects
+🎓 B.Tech student specializing in Artificial Intelligence and Machine Learning.
 
-Hello! I am a second-year B.Tech Artificial Intelligence and Machine Learning student.
+💻 Currently learning Python programming.
 
-This repository contains my beginner-level Python projects.
+🌱 Interested in Artificial Intelligence, Machine Learning and Data Science.
 
-## Project 1: Student Marks Calculator
+Skills
 
-### Features
-- Takes student name as input.
-- Accepts marks in five subjects.
-- Calculates total marks.
-- Calculates average marks.
-- Displays the student's grade.
-
-## Technologies Used
-- Python
+- Python (Beginner)
+- Google Colab
 - GitHub
 
-## About Me
-I am learning Python and exploring Artificial Intelligence and Machine Learning.
-How to Run
+Projects
 
-1. Install Python on your computer.
-2. Download or clone this repository.
-3. Open the project folder.
-4. Run the Python file.
-5. python marks_calculator.py
-   
+- Student Marks Calculator: A Python project that calculates total marks, average and grade.
+
+Goals
+
+- Improve my Python programming skills.
+- Learn Machine Learning.
+- Build more practical projects.
+
+Thank you for visiting my profile!
